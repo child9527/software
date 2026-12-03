@@ -48,12 +48,41 @@
 <div class="section-title">🚀 软件自动更新列表</div>
 
 <div class="filter-container">
-    <button class="filter-btn active" onclick="filterType(this)">Android</button>
-    <button class="filter-btn" onclick="filterType(this)">Win64</button>
+    <button class="filter-btn active" onclick="filterType(this)">Win64</button>
+    <button class="filter-btn" onclick="filterType(this)">Android</button>
 </div>
 
 <div id="software-list">
-<div class="card" data-type="Android">
+<div class="card" data-type="Win64">
+    <div class="card-body">
+        <div class="name">MyDouyin</div>
+        <div class="version">版本号：v0.2.72</div>
+        <div class="desc">强烈推荐安装。在一个窗口内集成 抖音（MyDouyin）、红果短剧（MyHongguo）、TikTok（MyTikTok）、哔哩哔哩（MyBili）、YouTube（MyYouTube）、人人视频（MyRenren） 与 TVBox 影视（MyTV） 七种模式，原生支持 macOS（Apple Silicon / Intel） 与 Windows 10/11（x64）。无需 Electron、无需安卓模拟器、无需额外安装 FFmpeg、Node/Deno 或 yt-dlp，打开即可通过系统硬件解码观看六大平台内容，以及你自己添加的 TVBox 订阅、OpenList / WebDAV 网盘与直播源。国内平台直连，海外平台走代理，互不干扰。</div>
+
+        <div class="assets-toggle open" onclick="this.classList.toggle('open'); this.nextElementSibling.classList.toggle('collapsed')">
+            <span class="tri"></span>资源
+        </div>
+        <div class="file-list">
+            <div class="file-row">
+                <a class="file-link" href="https://github.com/child9527/software/releases/download/MyDouyin-latest/mydouyin-setup-0.2.72-amd64.exe" title="直连下载">mydouyin-setup-0.2.72-amd64.exe</a>
+                <span class="file-size">8.7 MB</span>
+                <span class="file-mirrors">
+                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/MyDouyin-latest/mydouyin-setup-0.2.72-amd64.exe">GH-Proxy Com</a>
+                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/MyDouyin-latest/mydouyin-setup-0.2.72-amd64.exe">GH-Proxy Org</a>
+                </span>
+            </div>
+            <div class="file-row">
+                <a class="file-link" href="https://github.com/child9527/software/releases/download/MyDouyin-latest/MyDouyin.exe" title="直连下载">MyDouyin.exe</a>
+                <span class="file-size">25.7 MB</span>
+                <span class="file-mirrors">
+                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/MyDouyin-latest/MyDouyin.exe">GH-Proxy Com</a>
+                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/MyDouyin-latest/MyDouyin.exe">GH-Proxy Org</a>
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">Aerial-TV</div>
         <div class="version">版本号：v2.23</div>
@@ -82,52 +111,44 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">红果短剧TV</div>
-        <div class="version">版本号：kotlin-v0.16.28</div>
-        <div class="desc">红果短剧TV版，8年以上的电视选择第一个安装，8年以内的电视首选第三个安装</div>
+        <div class="version">版本号：v0.2.187</div>
+        <div class="desc">红果短剧TV版，不知道装哪个选第一个，老旧电视首选第二个安装</div>
 
         <div class="assets-toggle open" onclick="this.classList.toggle('open'); this.nextElementSibling.classList.toggle('collapsed')">
             <span class="tri"></span>资源
         </div>
         <div class="file-list">
             <div class="file-row">
-                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android5.apk" title="直连下载">hongguotv-kotlin-0.16.28-android5.apk</a>
-                <span class="file-size">5.1 MB</span>
+                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-0.2.187.apk" title="直连下载">hongguo-tv-0.2.187.apk</a>
+                <span class="file-size">29.6 MB</span>
                 <span class="file-mirrors">
-                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android5.apk">GH-Proxy Com</a>
-                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android5.apk">GH-Proxy Org</a>
+                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-0.2.187.apk">GH-Proxy Com</a>
+                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-0.2.187.apk">GH-Proxy Org</a>
                 </span>
             </div>
             <div class="file-row">
-                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm32-v7a.apk" title="直连下载">hongguotv-kotlin-0.16.28-android6-arm32-v7a.apk</a>
-                <span class="file-size">3.4 MB</span>
+                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-android5-0.2.187.apk" title="直连下载">hongguo-tv-android5-0.2.187.apk</a>
+                <span class="file-size">29.6 MB</span>
                 <span class="file-mirrors">
-                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm32-v7a.apk">GH-Proxy Com</a>
-                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm32-v7a.apk">GH-Proxy Org</a>
+                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-android5-0.2.187.apk">GH-Proxy Com</a>
+                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-android5-0.2.187.apk">GH-Proxy Org</a>
                 </span>
             </div>
             <div class="file-row">
-                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm64-v8a.apk" title="直连下载">hongguotv-kotlin-0.16.28-android6-arm64-v8a.apk</a>
-                <span class="file-size">3.4 MB</span>
+                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-mpv-0.2.187.apk" title="直连下载">hongguo-tv-mpv-0.2.187.apk</a>
+                <span class="file-size">46.7 MB</span>
                 <span class="file-mirrors">
-                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm64-v8a.apk">GH-Proxy Com</a>
-                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6-arm64-v8a.apk">GH-Proxy Org</a>
-                </span>
-            </div>
-            <div class="file-row">
-                <a class="file-link" href="https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6.apk" title="直连下载">hongguotv-kotlin-0.16.28-android6.apk</a>
-                <span class="file-size">3.4 MB</span>
-                <span class="file-mirrors">
-                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6.apk">GH-Proxy Com</a>
-                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguotv-kotlin-0.16.28-android6.apk">GH-Proxy Org</a>
+                    <a class="btn" href="https://gh-proxy.com/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-mpv-0.2.187.apk">GH-Proxy Com</a>
+                    <a class="btn" href="https://v4.gh-proxy.org/https://github.com/child9527/software/releases/download/hongguoTV-latest/hongguo-tv-mpv-0.2.187.apk">GH-Proxy Org</a>
                 </span>
             </div>
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">Bili23-Downloader</div>
         <div class="version">版本号：v2.21.0</div>
@@ -164,7 +185,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">SwitchHosts</div>
         <div class="version">版本号：v5.0.3</div>
@@ -193,7 +214,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">Filee</div>
         <div class="version">版本号：v2.5.0</div>
@@ -222,7 +243,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">极速播TV</div>
         <div class="version">版本号：极速播TV</div>
@@ -243,7 +264,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">FlClash</div>
         <div class="version">版本号：v0.9.5</div>
@@ -272,7 +293,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">FlClash</div>
         <div class="version">版本号：v0.9.5</div>
@@ -301,7 +322,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">Clash Verge Rev</div>
         <div class="version">版本号：v2.5.10</div>
@@ -322,7 +343,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">Mocreak</div>
         <div class="version">版本号：v3.1.1</div>
@@ -343,7 +364,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">洛雪音乐</div>
         <div class="version">版本号：v1.9.4</div>
@@ -364,7 +385,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">洛雪音乐</div>
         <div class="version">版本号：v2.12.7</div>
@@ -393,7 +414,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">GKD</div>
         <div class="version">版本号：v1.13.2</div>
@@ -414,7 +435,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">TVBoxOSC</div>
         <div class="version">版本号：20261111-1518</div>
@@ -435,7 +456,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">V2rayNg</div>
         <div class="version">版本号：2.3.15</div>
@@ -464,7 +485,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">v2rayN</div>
         <div class="version">版本号：7.25.6</div>
@@ -493,7 +514,7 @@
         </div>
     </div>
 </div>
-<div class="card" data-type="Android">
+<div class="card hidden" data-type="Android">
     <div class="card-body">
         <div class="name">Bilibili TV</div>
         <div class="version">版本号：v10.0</div>
@@ -514,7 +535,7 @@
         </div>
     </div>
 </div>
-<div class="card hidden" data-type="Win64">
+<div class="card" data-type="Win64">
     <div class="card-body">
         <div class="name">Bilibili Downloader GUI</div>
         <div class="version">版本号：v1.81.0</div>
@@ -892,7 +913,7 @@
 </div>
 
 <div class="footer">
-    自动生成时间：2026-12-03 09:32:28
+    自动生成时间：2026-12-03 19:04:01
 </div>
 </div>
 

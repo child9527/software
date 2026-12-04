@@ -115,11 +115,34 @@ body {
     object-fit: cover;
 }
 
+.name-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin-bottom: 4px;
+}
+
 .name {
     font-size: 1.1rem;
     font-weight: bold;
     color: #fff;
-    margin-bottom: 4px;
+}
+
+.source-link {
+    font-size: 0.8rem;
+    color: #ccc;
+    text-align: right;
+}
+
+.source-link a {
+    color: #4aa3ff;
+    text-decoration: underline;
+}
+
+.source-link a:hover {
+    color: #6ab8ff;
 }
 
 .version,

@@ -131,9 +131,9 @@ body {
 }
 
 .source-link {
-    font-size: 1rem;
+    font-size: 0.8rem;
     color: #ccc;
-    text-align: left;
+    text-align: right;
 }
 
 .source-link a {

@@ -115,25 +115,17 @@ body {
     object-fit: cover;
 }
 
-.name-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 6px 12px;
-    margin-bottom: 4px;
-}
-
 .name {
     font-size: 1.1rem;
     font-weight: bold;
     color: #fff;
+    margin-bottom: 4px;
 }
 
 .source-link {
-    font-size: 0.8rem;
+    font-size: 0.92rem;
     color: #ccc;
-    text-align: right;
+    margin-bottom: 4px;
 }
 
 .source-link a {
@@ -147,8 +139,8 @@ body {
 
 .version,
 .size {
-    font-size: 0.85rem;
-    color: #aaa;
+    font-size: 0.92rem;
+    color: #ccc;
 }
 
 .desc {
